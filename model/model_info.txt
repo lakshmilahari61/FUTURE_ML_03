@@ -1,0 +1,10 @@
+Resume Candidate Screening Model
+
+Algorithm Used:
+Random Forest Classifier
+
+Accuracy:
+0.70
+
+Purpose:
+Predict whether a candidate is likely to be hired based on resume-related features such as education, CGPA, internships, projects, certifications, skills, and experience.
